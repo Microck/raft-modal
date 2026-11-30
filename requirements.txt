@@ -1,0 +1,2 @@
+modal==1.6.2
+raft @ git+https://github.com/Microck/raft.git@ee6e7daf0287a1e365a6bb9dbb81e33a084c6c2f
